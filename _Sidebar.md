@@ -27,7 +27,7 @@
 [[Entwicklung]]
 
 - [[Modularität]]
-- [[Aufbau des Objektes | Struktur]]
+- [[Struktur des Objektes]]
 - [[Coding im externen Editor]]
 - [[Umwandlung GSM-XML]]
 - [[UI Design mit Archicad]]
