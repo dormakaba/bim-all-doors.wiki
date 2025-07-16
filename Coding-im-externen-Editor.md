@@ -1,4 +1,4 @@
-### Coding im externen Editor
+### Programmierung
 
-Das Ursprungsobjekt wurde mit Sublime Text, anfangs einem eigenen und dann dem GDL-Schema von Lukas Becker entwickelt.
+Der Quelltext des Ursprungsobjektes wurde mit Sublime Text und anfangs einem eigenen, später dann dem GDL-Schema von Lukas Becker entwickelt.
 
