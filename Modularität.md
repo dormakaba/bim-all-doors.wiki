@@ -14,4 +14,8 @@ Komplexere Objekte bestehen aus einem Haupt und ggf. mehreren Makroobjekten (bei
 
 BILD
 
+Entscheidend ist dabei auch die Behandlung von Variablen und Objekt- und Makro-Parametern. Siehe hierzu auch [selfGDL/PARAMETERS](https://www.selfgdl.de/non-geo-scripte/parameter-script/parameters/#Beispiel%20Erl%C3%A4uterung). Das MUSS man in der Tiefe verstanden haben, sonst braucht man mit der **bim_all_doors** erst gar nicht anfangen. ;)
+
 ### Automatische Erkennung von Modulen
+
+Makro-Objekte werden i.d.R. explizit aufgerufen. D.h. der Name steht explizit im `call`-Befehl. Er kann aber auch aus einer Text-Variablen kommen. Und hier ist bei der **bim_all_doors** ein Trick eingebaut. Damit, ohne das Hauptobjekt zu ändern, neue Module eingebunden werden können, ermittelt das Hauptobjekt die verfügbaren und passenden Module automatisch selbst und bietet sie in der Folge zur Auswahl an. Der Kniff besteht darin, dass zu jedem Modul in der Bibliothek ein identisch benanntes Bitmap liegt. Inhalt und Größe sind egal, nur der Name muss stimmen. Dabei ist ein Teil des Namens vorgegeben, da er den Typ des Moduls (Türblatt, Zarge, Beschläge e.a.) definiert. Das Hauptobjekt sucht beim Start alle Namen aller geladenen Bitmaps nach diesem Muster durch und identifiziert so die verfügbaren Module.
