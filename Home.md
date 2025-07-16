@@ -1,6 +1,6 @@
 Willkommen bei
 
-**bim-all-doors**
+**bim_all_doors**
 
 dem generische Türkonfigurator für Archicad. 
 
