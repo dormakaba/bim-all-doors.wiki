@@ -1,4 +1,4 @@
-Das GDL-Objekt **bim_all_doors** ist ursprünglich von dormakaba entwickelt worden und wurde von Beginn an zur unentgeltlichen Nutzung zur Verfügung gestellt. Mit der Freistellung des Objektes als open source ist die Modifikation des grundlegenden GDL-Objektes und seiner Module im Rahmen der gewährten [MIT-Lizenz](https://github.com/dormakaba/bim-all-doors?tab=MIT-1-ov-file#MIT-1-ov-file) zulässig.
+Das GDL-Objekt **bim_all_doors** ist ursprünglich von dormakaba entwickelt worden und wurde von Beginn an zur unentgeltlichen Nutzung zur Verfügung gestellt. Mit der Freistellung des Objektes als open source ist die Modifikation des grundlegenden GDL-Objektes und seiner Module im Rahmen der gewährten [CC-Lizenz](https://github.com/dormakaba/bim-all-doors#CC0-1.0-1-ov-file) zulässig.
 
 Die Modifikation und Programmierung von eigenen Modulen durch den User oder die Community für Zargen, Türblätter, Beschlags-Varianten oder anderer Komponenten zur Ergänzung der allgemeinen Module der **bim_all_doors** ist möglich. 
 
