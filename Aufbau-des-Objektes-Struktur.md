@@ -1,3 +1,12 @@
+### Komponenten
+
+* Master-GDL
+* Model View Options - Einstellungsobjekt
+* Hauptobjekt
+* Makroobjekte (plus Bitmap)
+* Leere Türöffnung
+* Etikettenobjekt
+
 ### Grundstruktur
 
 BILD
