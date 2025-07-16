@@ -1,4 +1,4 @@
-# Allgemeines
+### Allgemeines
 zur GDL-Programmierung bzw. Skriptbehandlung in Archicad:
 
 Programme starten in der ersten Codezeile und enden entweder am Ende des Quelltextes oder beim Befehl END oder STOP o.ä.  
@@ -13,3 +13,5 @@ BILD
 Komplexere Objekte bestehen aus einem Haupt und ggf. mehreren Makroobjekten (bei der **bim_all_doors** "Module"), die von der Struktur her wie normale Objekte aussehen, aber aus einem Hauptobjekt heraus als Unterprogramme (mit dem Befehl `call`)aufgerufen werden. Auch da werden die Skripte nach Kontext abgearbeitet und immer voran das Master Skript.
 
 BILD
+
+### Automatische Erkennung von Modulen
