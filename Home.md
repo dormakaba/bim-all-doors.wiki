@@ -4,7 +4,7 @@ Willkommen bei
 
 dem generische Türkonfigurator für Archicad. 
 
-shared by dormakaba
+shared by [dormakaba](https://www.dormakaba.com/de-de/planen-ausschreiben/besser-planen-mit-bim/bim-all-doors)
 
 In diesem Wiki findet sich...
 * die Historie
