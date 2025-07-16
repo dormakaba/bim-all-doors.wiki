@@ -9,7 +9,7 @@ Gibt man z.B. auf der ersten Seite unter Hersteller _develop_ ein, erscheinen ne
 Man kann durch den Wegfall des Schreibschutzes die Objekte zwar auch in Archicad öffnen und bearbeiten, läuft dabei aber Gefahr sich bei den kommenden Änderungen in der Komplexität zu verlieren. Im folgenden wird die bisherige Entwicklungsstruktur der **bim all doors** beschrieben und auch nur in dieser hier bei github gepflegt. 
 
 Entwicklungsstruktur:
-* Coding im externen Editor (sublime Text)
+* [[Coding im externen Editor]] (Sublime Text)
 * Umwandlung **GSM** in **XML**, Zerlegung mit **GDL nucleus** und zurück
 * UI Design/Entwicklung mit einem Archicad Projekt
 
