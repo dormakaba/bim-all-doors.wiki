@@ -1,7 +1,5 @@
-[[Home]]
-
-[[Dokumentation]]
-
+[[Home]]  
+[[Dokumentation]]  
 - [[Funktionen des Bibliothekselementes]]
 - [[Lizenz]]
 - [[Installation]]
@@ -23,9 +21,7 @@
 - [[Favoriten]]
 - [[Türliste]]
 - [[Haftungsausschluß]]
-
-[[Entwicklung]]
-
+[[Entwicklung]]  
 - [[Modularität]]
 - [[Struktur des Objektes]]
 - [[Coding im externen Editor]]
