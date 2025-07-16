@@ -10,7 +10,7 @@ Man kann durch den Wegfall des Schreibschutzes die Objekte zwar auch in Archicad
 
 Entwicklungsstruktur:
 * Coding im externen Editor (sublime Text)
-* Umwandlung GSM in XML, Zerlegung mit GDL nucleus und zurück
+* Umwandlung **GSM** in **XML**, Zerlegung mit **GDL nucleus** und zurück
 * UI Design/Entwicklung mit einem Archicad Projekt
 
 Die speziellen dormakaba Module mit den dormakaba Produkten sind zwar als GSM-Objekte und XML-Dateien ebenfalls ohne Schreibschutz, aber die Logik und Parameter stammen ursprünglich aus komplexen Matrizen (in Excel), die per Makro den Quellcode und Parameterlisten der Module erzeugen. Diese sind aus NDA-Gründen nicht öffentlich zugänglich. Wenn sich jemand an diese Module wagen und Inhalte ergänzen möchte oder für andere Hersteller erzeugen möchte, möge sich bitte direkt mit dormakaba/Frank Beister in Verbindung setzen.
