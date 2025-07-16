@@ -2,7 +2,7 @@
 zur GDL-Programmierung bzw. Skriptbehandlung in Archicad:
 
 Programme starten in der ersten Codezeile und enden entweder am Ende des Quelltextes oder beim Befehl END oder STOP o.ä.  
-GDL-Objekte enthalten mehrere Programme, die je nach Kontext abgearbeitet werden. In GDL-Objekten gibt es zusätzlich ein Master-Skript, das IMMER vor dem eigentlichen Kontext-Skript abgearbeitet wird.
+GDL-Objekte enthalten mehrere Programme, die je nach Kontext abgearbeitet werden. Sie enthalten zusätzlich ein Master-Skript, das IMMER vor dem eigentlichen Kontext-Skript abgearbeitet wird.
 
 BILD
 
