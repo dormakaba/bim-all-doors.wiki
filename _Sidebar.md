@@ -1,4 +1,4 @@
 [[Home]]
-- [[Dokumentation]]
-- [[Entwicklung]]
-  - [[Coding im externen Editor]]
+[[Dokumentation]]
+[[Entwicklung]]
+- [[Coding im externen Editor]]
