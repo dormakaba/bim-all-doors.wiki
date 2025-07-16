@@ -1,0 +1,3 @@
+Das GDL-Objekt BIM-ALL-DOORS ist Eigentum von dormakaba und kann unentgeltlich genutzt werden. Die Modifikation des grundlegenden GDL-Objektes ist nur nach Abstimmung, Prüfung und mit Einverständnis der Abteilung Marketing Solutions von dormakaba erlaubt.
+
+Die Programmierung von eigenen GDL-Plugin durch den User oder die Ergänzung von Plugin-Modulen Dritter für Zargen, Türblätter, Beschlags-Varianten und Komponenten zur Ergänzung der allgemeinen Module der BIM-ALL-DOORS ist möglich. dormakaba übernimmt für diese erweiterten Module keinerlei Gewähr für die Funktionsfähigkeit der Erweiterungen und somit für die Wechselwirkungen und Funktion des gesamten BIM-ALL-DOORS.
