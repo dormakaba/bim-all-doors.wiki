@@ -2,7 +2,7 @@ Die **bim_all_doors** ist ein für GDL-Objekte sehr komplexes Objekt mit zahlrei
 
 Man sollte also schon ein gehöriges Maß an GDL-Programmiererfahrung und Archicad-Kenntnissen mitbringen, wenn man sich hier an den Code wagen möchte.
 
-In der ursprünglichen Entwicklung wurden eine Reihe von Erweiterungen des Objektes schon vorgedacht, aber nur prinzipiell angelegt (z.B. die Mehrsprachigkeit) und in der finalen Version deaktiviert. So gibt es auch einige "versteckte" Funktionen, die nur für den Status "develop" verfügbar sind, aber auch nur debugging und Codeentwicklung unterstützen und funktional keine Auswirkung haben.
+In der ursprünglichen Entwicklung wurden eine Reihe von Erweiterungen des Objektes schon vorgedacht, aber nur prinzipiell angelegt (z.B. die Mehrsprachigkeit) und in der finalen Version deaktiviert. So gibt es auch einige "versteckte" Funktionen, die nur für den Status "develop" verfügbar sind, nur debugging und Codeentwicklung unterstützen und funktional keine Auswirkung haben.
 
 Gibt man z.B. auf der ersten Seite unter Hersteller _develop_ ein, erscheinen neben dem UI einige Eingabefelder, um direkten Zugriff auf Parametereinstellungen zu bekommen, die in diesem Kontext (UI-Einstellungs-Seite) relevant bzw. für die Entwicklung hilfreich sind. Das ist also kein EasterEgg und liefert zusätzliche Funktionen, sondern dient ausschließlich der Objekt-Entwicklung!
 
