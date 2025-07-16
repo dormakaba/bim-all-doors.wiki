@@ -10,7 +10,7 @@ In einigen Fällen kann sich das noch erweitern. Z.B. wenn in einem 2D-Skript ei
 
 BILD
 
-Komplexere Objekte bestehen aus einem Haupt und ggf. mehreren Makroobjekten (bei der **bim_all_doors** "Module"), die von der Struktur her wie normale Objekte aussehen, aber aus einem Hauptobjekt heraus als Unterprogramme (mit dem Befehl `call`)aufgerufen werden. Auch da werden die Skripte nach Kontext abgearbeitet und immer voran das Master Skript.
+Komplexere Objekte bestehen aus einem Haupt und ggf. mehreren Makroobjekten (bei der **bim_all_doors** "Module"), die von der Struktur her wie normale Objekte aussehen, aber aus einem Hauptobjekt heraus als Unterprogramme (mit dem Befehl `call`) aufgerufen werden. Auch da werden die Skripte nach Kontext abgearbeitet und immer voran das Master Skript.
 
 BILD
 
