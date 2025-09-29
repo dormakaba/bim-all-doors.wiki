@@ -1,4 +1,5 @@
 [[Home]]  
+[[Historie]]
 [[Dokumentation]]  
 - [[Funktionen des Bibliothekselementes]]
 - [[Lizenz]]
