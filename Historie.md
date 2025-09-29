@@ -1,15 +1,7 @@
-BIM All Doors: Die offene und universelle BIM-Lösung für ArchiCAD
+Die Entwicklung des Archicad GDL-Objektes "bim-all-doors" wurde durch dormakaba Deutschland im Jahre 2017 angestoßen. Ziel war es, ein modulares Objekt zu schaffen, das die komplexe Logik an der Tür kombiniert mit der Erweiterbarkeit um neue Komponenten. Ein Türsystem besteht aus unterschiedlichen Komponenten, gefertigt und geliefert von unterschiedlichen Herstellern. Die Funktion des Gesamtsystems kann nur erreicht werden, wenn diese unterschiedlichen Komponenten einwandfrei zusammenspielen. Um diese Komplexität abzubilden, wurde daher ein GDL-Objekt entworfen, dass über Module erweiterbar ist und in sich eine geschlossene und kohärente Logik abbildet. Und dies auch für Komponenten andere Hersteller.
 
-Mit dem universellen BIM-Tool für ArchiCAD vereinfachen Sie die Planung von Zugangslösungen. BIM All Doors ist offen für alle gängigen Türtypen unterschiedlicher Hersteller, ermöglicht freies Design und die Einbindung bestehender Türen.
+Aufgrund der interner Umstrukturierungen innerhalb von dormakaba musste die Entwicklung im Jahre 2023 leider eingestellt werden. Da es aber durchgehen Anfragen für das Tool und sehr positives Feedback gabe, hat man sich dazu entschlossen, die weitere Entwicklung des Tools an die Community zu übergeben. Das uns erreichte Feedback und die zahlreichen Änderungswünsche unterstreichen, wie gut das Tool angenommen wird und welches Potenzial in ihm steckt.
 
-Sie arbeiten über alle Planungsphasen hinweg in einem konsistenten Modell mit einer einheitlichen Oberfläche und Datenstruktur – direkt in Ihrer gewohnten Arbeitsumgebung.
-
-Eine Community-basierte Weiterentwicklung
-
-BIM All Doors ist jetzt Open Source und wird als GitHub-Projekt von einer engagierten Community weiterentwickelt. Das ArchiCAD-Tool wurde über Jahre hinweg in enger Zusammenarbeit von dormakaba mit internen und externen Partnern konzipiert und kontinuierlich optimiert. Das uns erreichte Feedback und die zahlreichen Änderungswünsche unterstreichen, wie gut das Tool angenommen wird und welches Potenzial in ihm steckt.
-
-Um dieses Potenzial auch weiterhin zu nutzen und das Tool stetig auszubauen, haben wir uns entschlossen, den Quellcode als Open Source zur Verfügung zu stellen und das Tool für alle Gewerke rund um die Tür zu öffnen.
-
-Die aktuelle Version sowie das Projekt finden Sie im GitHub Repository.
+Um dieses Potenzial auch weiterhin zu nutzen und das Tool stetig auszubauen, hat man sich entschlossen, den Quellcode als Open Source zur Verfügung zu stellen und das Tool für alle Gewerke rund um die Tür zu öffnen. Die aktuelle Version sowie das Projekt finden Sie in diesem GitHub Repository.
 
 Bitte beachten Sie: Für Fragen und Support zum Tool wenden Sie sich bitte an die Projektseite in GitHub. dormakaba übernimmt keinerlei Support für das Tool und ist auch nicht mehr für die inhaltliche Gestaltung und Korrektheit verantwortlich.
